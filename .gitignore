@@ -1,0 +1,34 @@
+
+# Dependencies
+/node_modules/
+
+# Build output
+/dist/
+/out-tsc/
+/tmp/
+/.angular/
+# Build output
+/dist/
+/out-tsc/
+/tmp/
+/.angular/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editors / IDEs
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
